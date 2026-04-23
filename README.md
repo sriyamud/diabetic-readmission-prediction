@@ -1,6 +1,7 @@
 # Predicting Readmission Rate for Diabetic Patients Using Machine Learning
 
-**UC Berkeley MIDS — DS 207 Final Project**
+**UC Berkeley MIDS — DS 207 Final Project**  
+Colin Frishberg · Terra Jiang · Rahil Sharma · Sai Sriya Mudigonda
 
 ---
 
